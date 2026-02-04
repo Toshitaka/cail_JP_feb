@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="株式会社ケイル - AI × キャラクターで、人類のコミュニケーションを再発明する">
+    <title>株式会社ケイル | CAIL Inc.</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="header__logo">CAIL</a>
+            <nav class="header__nav">
+                <a href="vision.html" class="header__nav-link">私たちが目指すもの</a>
+                <a href="business.html" class="header__nav-link">事業内容</a>
+                <a href="ceo.html" class="header__nav-link">代表者</a>
+                <a href="advisors.html" class="header__nav-link">アドバイザー</a>
+                <a href="news.html" class="header__nav-link">お知らせ</a>
+                <a href="company.html" class="header__nav-link">会社概要</a>
+                <a href="contact.html" class="header__nav-link">お問い合わせ</a>
+            </nav>
+            <button class="header__menu-btn" id="menuToggle" aria-label="メニュー">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="vision.html" class="mobile-menu__link">私たちが目指すもの</a>
+        <a href="business.html" class="mobile-menu__link">事業内容</a>
+        <a href="ceo.html" class="mobile-menu__link">代表者</a>
+        <a href="advisors.html" class="mobile-menu__link">専門家・アドバイザー</a>
+        <a href="news.html" class="mobile-menu__link">お知らせ</a>
+        <a href="responsibility.html" class="mobile-menu__link">私たちの考える責任</a>
+        <a href="company.html" class="mobile-menu__link">会社概要</a>
+        <a href="careers.html" class="mobile-menu__link">採用について</a>
+        <a href="contact.html" class="mobile-menu__link">お問い合わせ</a>
+        <a href="compliance.html" class="mobile-menu__link">コンプライアンス</a>
+        <a href="privacy.html" class="mobile-menu__link">プライバシーポリシー</a>
+    </div>
+
+    <!-- Hero - Symbiotic Spark -->
+    <section class="hero">
+        <!-- WebGL Fluid Background -->
+        <canvas class="hero__canvas" id="fluidCanvas"></canvas>
+
+        <div class="container hero__content">
+            <span class="hero__label">CAIL Inc. — Character AI Lab</span>
+            <h1 class="hero__title">
+                AI × キャラクターで、<br>
+                人類のコミュニケーションを<br>
+                再発明する
+            </h1>
+            <p class="hero__subtitle">
+                私たちは、キャラクターAIによって、AIをより直感的で身近な存在にすることを目指しています。
+                技術だけでなく、体験設計・キャラクター表現・プロダクト設計を統合し、
+                人とAIの新しい関係性を創造します。
+            </p>
+            <a href="business.html" class="hero__cta">
+                <span>私たちのつくるもの</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+            </a>
+        </div>
+        <div class="hero__scroll">
+            <span>SCROLL</span>
+            <div class="hero__scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission-section">
+        <div class="container">
+            <div class="mission__header">
+                <p class="mission__label">Mission / Vision</p>
+                <h2 class="mission__title">私たちが目指すもの</h2>
+            </div>
+            <div class="mission-grid">
+                <div class="mission-item">
+                    <p class="mission-item__label">MISSION</p>
+                    <p class="mission-item__text">
+                        キャラクターAIによって、<br>
+                        AIをより直感的で身近な存在にする
+                    </p>
+                </div>
+                <div class="mission-item">
+                    <p class="mission-item__label">VISION</p>
+                    <p class="mission-item__text">
+                        AI × キャラクター × スマートフォンアプリによって、<br>
+                        新しいコミュニケーションインフラを創る
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Section - Interactive Orbit -->
+    <section class="business-section">
+        <div class="container">
+            <div class="business__header">
+                <p class="business__label">Business</p>
+                <h2 class="business__title">事業内容</h2>
+                <p class="business__intro">
+                    4つの要素が相互に作用し合い、一つのプロダクトを生み出す。<br>
+                    私たちは技術からではなく、人の体験から逆算して設計します。
+                </p>
+            </div>
+
+            <!-- Interactive Orbit Diagram -->
+            <div class="business-orbit">
+                <!-- Central Core -->
+                <div class="orbit__core">
+                    <span class="orbit__core-text">PRODUCT</span>
+                </div>
+
+                <!-- Orbiting Elements -->
+                <div class="orbit__ring">
+                    <div class="orbit__item" data-index="0">
+                        <div class="orbit__node">
+                            <span class="orbit__number">01</span>
+                            <span class="orbit__icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path
+                                        d="M12 18v-5.25m0 0a6.01 6.01 0 001.5-.189m-1.5.189a6.01 6.01 0 01-1.5-.189m3.75 7.478a12.06 12.06 0 01-4.5 0m3.75 2.383a14.406 14.406 0 01-3 0M14.25 18v-.192c0-.983.658-1.823 1.508-2.316a7.5 7.5 0 10-7.517 0c.85.493 1.509 1.333 1.509 2.316V18" />
+                                </svg>
+                            </span>
+                        </div>
+                        <div class="orbit__label">
+                            <h3>企画・設計</h3>
+                            <p>ユーザー体験から逆算</p>
+                        </div>
+                    </div>
+
+                    <div class="orbit__item" data-index="1">
+                        <div class="orbit__node">
+                            <span class="orbit__number">02</span>
+                            <span class="orbit__icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path
+                                        d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                                </svg>
+                            </span>
+                        </div>
+                        <div class="orbit__label">
+                            <h3>体験設計</h3>
+                            <p>「どう感じるか」を起点に</p>
+                        </div>
+                    </div>
+
+                    <div class="orbit__item" data-index="2">
+                        <div class="orbit__node">
+                            <span class="orbit__number">03</span>
+                            <span class="orbit__icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path
+                                        d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5" />
+                                </svg>
+                            </span>
+                        </div>
+                        <div class="orbit__label">
+                            <h3>UX研究</h3>
+                            <p>人とAIの関係性を問い直す</p>
+                        </div>
+                    </div>
+
+                    <div class="orbit__item" data-index="3">
+                        <div class="orbit__node">
+                            <span class="orbit__number">04</span>
+                            <span class="orbit__icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path
+                                        d="M21 7.5l-9-5.25L3 7.5m18 0l-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                                </svg>
+                            </span>
+                        </div>
+                        <div class="orbit__label">
+                            <h3>プロダクト設計</h3>
+                            <p>統合的な設計で持続可能に</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Connection Lines (SVG) -->
+                <svg class="orbit__connections" viewBox="0 0 400 400">
+                    <circle cx="200" cy="200" r="120" class="orbit__path" />
+                    <line x1="200" y1="80" x2="200" y2="200" class="orbit__line" />
+                    <line x1="320" y1="200" x2="200" y2="200" class="orbit__line" />
+                    <line x1="200" y1="320" x2="200" y2="200" class="orbit__line" />
+                    <line x1="80" y1="200" x2="200" y2="200" class="orbit__line" />
+                </svg>
+            </div>
+
+            <!-- Detail Cards (shown on hover/click) -->
+            <div class="business-details">
+                <div class="detail-card active" data-index="0">
+                    <p class="detail-card__desc">
+                        技術から始めるのではなく、ユーザーにとって意味のある体験から逆算して設計します。
+                        市場調査、ユーザーリサーチ、競合分析を通じて、真に価値あるプロダクトの姿を描きます。
+                    </p>
+                </div>
+                <div class="detail-card" data-index="1">
+                    <p class="detail-card__desc">
+                        「何ができるか」ではなく「どう感じるか」を起点に、体験と技術を一体で考えます。
+                        感情的なつながりを生むインターフェースをデザインします。
+                    </p>
+                </div>
+                <div class="detail-card" data-index="2">
+                    <p class="detail-card__desc">
+                        最新の技術動向を追いながらも、人とAIの関係性そのものを問い直し続けます。
+                        学術研究とプロダクト開発の橋渡しを行います。
+                    </p>
+                </div>
+                <div class="detail-card" data-index="3">
+                    <p class="detail-card__desc">
+                        企画・体験・技術の分断を避けた統合的な設計で、持続可能なプロダクトを作ります。
+                        すべての要素が調和したプロダクトを実現します。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container cta__inner">
+            <p class="cta__text">詳細は各ページをご覧ください</p>
+            <div class="cta__links">
+                <a href="ceo.html" class="cta__link">代表者について</a>
+                <a href="advisors.html" class="cta__link">アドバイザー</a>
+                <a href="company.html" class="cta__link">会社概要</a>
+                <a href="contact.html" class="cta__link">お問い合わせ</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div>
+                    <div class="footer__brand">CAIL</div>
+                    <div class="footer__info">
+                        株式会社ケイル<br>
+                        〒150-0022 東京都渋谷区恵比寿南一丁目20番6号 プレファス恵比寿4F<br>
+                        設立：令和7年7月15日 ｜ 資本金：100万円
+                    </div>
+                </div>
+                <div class="footer__links">
+                    <a href="vision.html" class="footer__link">私たちが目指すもの</a>
+                    <a href="business.html" class="footer__link">事業内容</a>
+                    <a href="company.html" class="footer__link">会社概要</a>
+                    <a href="compliance.html" class="footer__link">コンプライアンス</a>
+                    <a href="privacy.html" class="footer__link">プライバシーポリシー</a>
+                    <a href="contact.html" class="footer__link">お問い合わせ</a>
+                </div>
+            </div>
+            <p class="footer__copyright">&copy; 2025 株式会社ケイル All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="fluidgl.js"></script>
+    <script src="animations.js"></script>
+    <script>
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>

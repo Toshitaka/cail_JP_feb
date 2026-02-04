@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="専門家・アドバイザー - 株式会社ケイル">
+    <title>専門家・アドバイザー | 株式会社ケイル</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header header--light">
+        <div class="container header__inner">
+            <a href="index.html" class="header__logo">CAIL</a>
+            <nav class="header__nav">
+                <a href="vision.html" class="header__nav-link">私たちが目指すもの</a>
+                <a href="business.html" class="header__nav-link">事業内容</a>
+                <a href="ceo.html" class="header__nav-link">代表者</a>
+                <a href="advisors.html" class="header__nav-link">アドバイザー</a>
+                <a href="news.html" class="header__nav-link">お知らせ</a>
+                <a href="company.html" class="header__nav-link">会社概要</a>
+                <a href="contact.html" class="header__nav-link">お問い合わせ</a>
+            </nav>
+            <button class="header__menu-btn" id="menuToggle" aria-label="メニュー">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="vision.html" class="mobile-menu__link">私たちが目指すもの</a>
+        <a href="business.html" class="mobile-menu__link">事業内容</a>
+        <a href="ceo.html" class="mobile-menu__link">代表者</a>
+        <a href="advisors.html" class="mobile-menu__link">専門家・アドバイザー</a>
+        <a href="news.html" class="mobile-menu__link">お知らせ</a>
+        <a href="company.html" class="mobile-menu__link">会社概要</a>
+        <a href="contact.html" class="mobile-menu__link">お問い合わせ</a>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <p class="page-header__breadcrumb"><a href="index.html">ホーム</a> / 専門家・アドバイザー</p>
+            <h1 class="page-header__title">専門家・アドバイザー</h1>
+            <p class="page-header__sub">Advisors</p>
+        </div>
+    </section>
+
+    <!-- Content -->
+    <section class="content-section">
+        <div class="container">
+            <div style="max-width: 800px;">
+                <div class="advisor">
+                    <h3 class="advisor__name">山田 太郎</h3>
+                    <p class="advisor__role">AI技術アドバイザー</p>
+                    <p class="advisor__bio">
+                        大手テクノロジー企業にてAI研究開発に15年以上従事。自然言語処理と感情認識AI分野の第一人者として、複数の国際特許を保有。現在は複数のAIスタートアップの技術顧問を務める。
+                    </p>
+                </div>
+
+                <div class="advisor">
+                    <h3 class="advisor__name">佐藤 花子</h3>
+                    <p class="advisor__role">UX/デザインアドバイザー</p>
+                    <p class="advisor__bio">
+                        グローバルデザインファームにてリードデザイナーを歴任。人間中心設計の観点から、AIとユーザーの自然なインタラクション設計を専門とする。国内外のデザインアワード多数受賞。
+                    </p>
+                </div>
+
+                <div class="advisor">
+                    <h3 class="advisor__name">鈴木 一郎</h3>
+                    <p class="advisor__role">事業戦略アドバイザー</p>
+                    <p class="advisor__bio">
+                        エンターテインメント業界で20年以上のキャリアを持つ。複数のスタートアップの立ち上げと成長を支援し、現在はベンチャーキャピタルのパートナーも務める。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer footer--light">
+        <div class="container">
+            <div class="footer__inner">
+                <div>
+                    <div class="footer__brand">CAIL</div>
+                    <div class="footer__info">
+                        株式会社ケイル<br>
+                        〒150-0022 東京都渋谷区恵比寿南一丁目20番6号 プレファス恵比寿4F
+                    </div>
+                </div>
+                <div class="footer__links">
+                    <a href="vision.html" class="footer__link">私たちが目指すもの</a>
+                    <a href="business.html" class="footer__link">事業内容</a>
+                    <a href="company.html" class="footer__link">会社概要</a>
+                    <a href="privacy.html" class="footer__link">プライバシーポリシー</a>
+                    <a href="contact.html" class="footer__link">お問い合わせ</a>
+                </div>
+            </div>
+            <p class="footer__copyright">&copy; 2025 株式会社ケイル All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>
