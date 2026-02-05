@@ -113,8 +113,8 @@ h4 {
 }
 
 h1 {
-    font-size: clamp(2.5rem, 8vw, 5rem);
-    line-height: 1.2;
+    font-size: clamp(1.8rem, 5vw, 2.8rem);
+    line-height: 1.5;
 }
 
 h2 {
@@ -176,14 +176,26 @@ h3 {
 
 .header__logo {
     font-family: var(--font-display);
-    font-size: 1.75rem;
+    \n font-size: 1.75rem;
     font-weight: 700;
     letter-spacing: 0.15em;
     color: var(--dark-text);
+    display: flex;
+    align-items: center;
+}
+
+.logo-img {
+    height: 28px;
+    width: auto;
+    filter: invert(1) brightness(2);
 }
 
 .header--light .header__logo {
     color: var(--light-text);
+}
+
+.header--light .logo-img {
+    filter: none;
 }
 
 .header__nav {
@@ -292,7 +304,7 @@ h3 {
 .hero__content {
     position: relative;
     z-index: 1;
-    max-width: 1000px;
+    max-width: 1400px;
     padding-left: 5%;
 }
 
@@ -313,7 +325,7 @@ h3 {
 .hero__title {
     color: var(--dark-text);
     margin-bottom: var(--space-lg);
-    max-width: 900px;
+    max-width: 100%;
 }
 
 .hero__title .word {
@@ -326,12 +338,12 @@ h3 {
 }
 
 .hero__subtitle {
-    font-size: clamp(1rem, 2vw, 1.25rem);
+    font-size: clamp(0.85rem, 1.5vw, 1rem);
     font-weight: 400;
     color: var(--dark-text-secondary);
-    line-height: 2.2;
+    line-height: 2;
     margin-bottom: var(--space-xl);
-    max-width: 650px;
+    max-width: 100%;
 }
 
 .hero__cta {
@@ -1015,6 +1027,28 @@ h3 {
     margin-top: 0;
 }
 
+.prose h2 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--light-text);
+    margin-top: var(--space-xl);
+    margin-bottom: var(--space-sm);
+    text-transform: none;
+    letter-spacing: 0;
+}
+
+.prose ul {
+    padding-left: var(--space-lg);
+    margin-bottom: var(--space-lg);
+}
+
+.prose ul li {
+    font-size: 0.9375rem;
+    line-height: 2.2;
+    color: var(--light-text-secondary);
+    margin-bottom: var(--space-xs);
+}
+
 /* Form */
 .form-group {
     margin-bottom: var(--space-lg);
@@ -1093,6 +1127,12 @@ h3 {
     font-weight: 700;
     letter-spacing: 0.15em;
     color: var(--dark-text);
+}
+
+.footer__brand .logo-img {
+    height: 24px;
+    width: auto;
+    filter: invert(1) brightness(2);
 }
 
 .footer__info {
@@ -1401,4 +1441,129 @@ h3 {
         min-height: auto;
         padding: 120px 0 var(--space-xl);
     }
+}
+
+/* ----------------------------------------
+   Dark Page Theme Override
+   ---------------------------------------- */
+.dark-page {
+    background: var(--dark-bg);
+    color: var(--dark-text);
+}
+
+.dark-page .page-header {
+    background: var(--dark-bg);
+}
+
+.dark-page .page-header__breadcrumb {
+    color: var(--dark-text-tertiary);
+}
+
+.dark-page .page-header__breadcrumb a {
+    color: var(--dark-text-tertiary);
+}
+
+.dark-page .page-header__title {
+    color: var(--dark-text);
+}
+
+.dark-page .page-header__sub {
+    color: var(--dark-text-tertiary);
+}
+
+.dark-page .content-section {
+    background: var(--dark-bg);
+}
+
+.dark-page .profile__name {
+    color: var(--dark-text);
+}
+
+.dark-page .profile__title {
+    color: var(--dark-text-tertiary);
+}
+
+.dark-page .profile__bio {
+    color: var(--dark-text-secondary);
+}
+
+.dark-page .advisor {
+    border-bottom-color: var(--dark-border);
+}
+
+.dark-page .advisor__name {
+    color: var(--dark-text);
+}
+
+.dark-page .advisor__role {
+    color: var(--dark-text-tertiary);
+}
+
+.dark-page .advisor__bio {
+    color: var(--dark-text-secondary);
+}
+
+.dark-page .news-list {
+    border-top-color: var(--dark-border);
+}
+
+.dark-page .news-item {
+    border-bottom-color: var(--dark-border);
+}
+
+.dark-page .news-item__date {
+    color: var(--dark-text-tertiary);
+}
+
+.dark-page .news-item__title {
+    color: var(--dark-text);
+}
+
+.dark-page .company-table tr {
+    border-bottom-color: var(--dark-border);
+}
+
+.dark-page .company-table th {
+    color: var(--dark-text-tertiary);
+}
+
+.dark-page .company-table td {
+    color: var(--dark-text);
+}
+
+.dark-page .prose p {
+    color: var(--dark-text-secondary);
+}
+
+.dark-page .prose h3 {
+    color: var(--dark-text);
+}
+
+.dark-page .prose h2 {
+    color: var(--dark-text);
+}
+
+.dark-page .prose ul li {
+    color: var(--dark-text-secondary);
+}
+
+.dark-page .contact-form {
+    background: var(--dark-surface);
+    border-color: var(--dark-border);
+}
+
+.dark-page .form-group label {
+    color: var(--dark-text);
+}
+
+.dark-page .form-group input,
+.dark-page .form-group textarea {
+    background: var(--dark-bg);
+    border-color: var(--dark-border);
+    color: var(--dark-text);
+}
+
+.dark-page .form-group input:focus,
+.dark-page .form-group textarea:focus {
+    border-color: var(--accent-primary);
 }
